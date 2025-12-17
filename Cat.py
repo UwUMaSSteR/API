@@ -6,4 +6,3 @@ def dataCat():
     Api=requests.get(Apilink) 
     data = Api.json()["fact"] 
     print (data)
-dataCat()
